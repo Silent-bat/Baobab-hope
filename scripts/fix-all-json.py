@@ -3,6 +3,8 @@ import json
 import os
 import glob
 
+import utils.transport
+import utils.session
 def fix_json_file(file_path):
     """Fix JSON file by re-parsing and re-writing it"""
     try:
